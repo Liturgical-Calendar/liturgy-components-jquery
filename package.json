@@ -34,8 +34,5 @@
     "rimraf": "^6.1.4",
     "webpack": "^5.113.0",
     "webpack-cli": "^5.1.4"
-  },
-  "resolutions": {
-    "tar": "^8.0.2"
   }
 }
